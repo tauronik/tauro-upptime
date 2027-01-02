@@ -4,17 +4,17 @@
     "url": "https://www.tauronik.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.tauronik.de.ico",
     "slug": "www-tauronik-de",
-    "status": "up",
+    "status": "down",
     "uptime": "99.04%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "96.78%",
-    "time": 1374,
-    "timeDay": 1364,
-    "timeWeek": 1210,
-    "timeMonth": 1141,
-    "timeYear": 1175,
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "96.77%",
+    "time": 1444,
+    "timeDay": 19790,
+    "timeWeek": 5836,
+    "timeMonth": 2301,
+    "timeYear": 1275,
     "dailyMinutesDown": {
       "2026-03-11": 44,
       "2026-04-22": 231,
@@ -51,7 +51,8 @@
       "2026-10-18": 1440,
       "2026-10-17": 60,
       "2026-10-22": 786,
-      "2026-10-21": 184
+      "2026-10-21": 184,
+      "2027-01-02": 4
     }
   },
   {
@@ -68,8 +69,8 @@
     "time": 1021,
     "timeDay": 790,
     "timeWeek": 1005,
-    "timeMonth": 952,
-    "timeYear": 1018,
+    "timeMonth": 949,
+    "timeYear": 1017,
     "dailyMinutesDown": {
       "2026-03-11": 43,
       "2026-04-22": 230,
@@ -115,7 +116,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/doc.tauromax.de.ico",
     "slug": "doc-tauromax-de",
     "status": "up",
-    "uptime": "97.91%",
+    "uptime": "97.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -123,7 +124,7 @@
     "time": 748,
     "timeDay": 909,
     "timeWeek": 1194,
-    "timeMonth": 1110,
+    "timeMonth": 1108,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-03-11": 43,
@@ -166,7 +167,7 @@
     "time": 1031,
     "timeDay": 711,
     "timeWeek": 740,
-    "timeMonth": 723,
+    "timeMonth": 716,
     "timeYear": 810,
     "dailyMinutesDown": {
       "2026-03-11": 42,
@@ -220,7 +221,7 @@
     "time": 1381,
     "timeDay": 1098,
     "timeWeek": 688,
-    "timeMonth": 636,
+    "timeMonth": 635,
     "timeYear": 647,
     "dailyMinutesDown": {
       "2026-03-09": 23,
@@ -275,7 +276,7 @@
     "time": 1362,
     "timeDay": 1626,
     "timeWeek": 1732,
-    "timeMonth": 1338,
+    "timeMonth": 1350,
     "timeYear": 1437,
     "dailyMinutesDown": {
       "2026-08-11": 421
@@ -295,7 +296,7 @@
     "time": 2470,
     "timeDay": 1369,
     "timeWeek": 1802,
-    "timeMonth": 1687,
+    "timeMonth": 1679,
     "timeYear": 1719,
     "dailyMinutesDown": {
       "2026-03-11": 41,
@@ -347,7 +348,7 @@
     "time": 517,
     "timeDay": 506,
     "timeWeek": 554,
-    "timeMonth": 511,
+    "timeMonth": 513,
     "timeYear": 512,
     "dailyMinutesDown": {
       "2026-06-27": 73
@@ -367,7 +368,7 @@
     "time": 515,
     "timeDay": 420,
     "timeWeek": 559,
-    "timeMonth": 510,
+    "timeMonth": 513,
     "timeYear": 514,
     "dailyMinutesDown": {
       "2026-03-11": 41,
